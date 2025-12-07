@@ -1,6 +1,6 @@
 # LMD GHOST Simulator
 
-A visual simulator for the LMD GHOST (Latest Message Driven Greediest Heaviest Observed SubTree) fork choice algorithm used in Ethereum 2.0.
+A visual simulator for the LMD GHOST (Latest Message Driven Greediest Heaviest Observed SubTree) fork choice algorithm used in Ethereum post-merge.
 
 ## Features
 
